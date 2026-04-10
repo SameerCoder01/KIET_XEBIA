@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Color Palette */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-calculator: #16161f;
+  --bg-display: #1c1c28;
+  --bg-button: #1e1e2e;
+  --bg-button-hover: #282840;
+  --bg-operator: #6c5ce7;
+  --bg-operator-hover: #7d6ff0;
+  --bg-equals: #00cec9;
+  --bg-equals-hover: #00e0db;
+  --bg-clear: #e17055;
+  --bg-clear-hover: #f0826a;
+
+  --text-primary: #e8e8f0;
+  --text-secondary: #8888a0;
+  --text-display: #ffffff;
+  --text-operator: #ffffff;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --shadow-glow: rgba(108, 92, 231, 0.15);
+  --shadow-button: rgba(0, 0, 0, 0.3);
+
+  /* Spacing */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-bounce: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
